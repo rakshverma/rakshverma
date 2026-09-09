@@ -1,10 +1,8 @@
 <div align="center">
 
-# RAKSHIT VERMA
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080A0D,55:10141A,100:173040&text=RAKSHIT%20VERMA&fontColor=B8FF2C&fontSize=48&fontAlignY=38&desc=AI%20%2F%20COMPUTER%20VISION%20ENGINEER&descAlignY=60&descSize=16&animation=fadeIn" alt="Rakshit Verma — AI and Computer Vision Engineer">
 
-### AI / Computer Vision Engineer
-
-**Research-grade ideas. Production-ready systems.**
+### Research-grade ideas · Production-ready systems
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-B8FF2C?style=for-the-badge&logo=vercel&logoColor=080A0D)](https://rakshit-verma.me)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-61E6FF?style=for-the-badge&logo=linkedin&logoColor=080A0D)](https://linkedin.com/in/rakshit-verma07)
@@ -122,9 +120,10 @@ These projects shaped the full-stack foundation I now bring to AI systems:
 
 <div align="center">
 
-![Rakshit's GitHub stats](https://github-readme-stats.vercel.app/api?username=rakshverma&show_icons=true&hide_border=true&bg_color=080A0D&title_color=B8FF2C&text_color=F2F0E9&icon_color=61E6FF)
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rakshverma&theme=github_dark" alt="Rakshit's GitHub statistics">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rakshverma&theme=github_dark" alt="Rakshit's top languages by repository">
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rakshverma&layout=compact&hide_border=true&bg_color=080A0D&title_color=B8FF2C&text_color=F2F0E9)
+<img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rakshverma&theme=github_dark" alt="Rakshit's GitHub contribution profile">
 
 </div>
 
