@@ -1,178 +1,139 @@
-# Hi there, I'm Rakshit Verma 👋
+<div align="center">
 
-**Location**: Bihar, Gaya | **Email**: vermarakshit609@gmail.com
+# RAKSHIT VERMA
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://rakshit-verma-portfolio.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rakshverma)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakshit-verma-472654313/)
-[![HuggingFace](https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=for-the-badge)](https://huggingface.co/rverma0631)
+### AI / Computer Vision Engineer
 
-## 🚀 About Me
+**Research-grade ideas. Production-ready systems.**
 
-Full-stack developer with hands-on experience in building web applications using **Django** and **React**. Skilled in backend development, frontend integration, and creating automation tools with Bash scripting. Experienced in applying **deep learning techniques** such as CNNs and LLMs for intelligent applications. Currently exploring advanced **GenAI development** and model fine-tuning.
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-B8FF2C?style=for-the-badge&logo=vercel&logoColor=080A0D)](https://rakshit-verma.me)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-61E6FF?style=for-the-badge&logo=linkedin&logoColor=080A0D)](https://linkedin.com/in/rakshit-verma07)
+[![Hugging Face](https://img.shields.io/badge/HUGGING_FACE-DCA64A?style=for-the-badge&logo=huggingface&logoColor=080A0D)](https://huggingface.co/rverma0631)
+[![Email](https://img.shields.io/badge/EMAIL-F2F0E9?style=for-the-badge&logo=gmail&logoColor=080A0D)](mailto:vermarakshit609@gmail.com)
 
-- 🔭 **Currently working on**: Fine-tuning language models and building AI-powered web applications
-- 🌱 **Learning**: Advanced GenAI techniques, RAG systems, and multimodal AI
-- 💡 **Interests**: AI/ML Engineering, Full-Stack Development, Automation
-- 🎯 **Goal**: Creating intelligent applications that solve real-world problems
-
-## 🛠️ Technical Skills
-
-### 💻 **Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-
-### 🤖 **AI/ML & Data Science**
-- **Deep Learning**: CNNs, LLMs, Model Fine-tuning
-- **Libraries**: TensorFlow, NumPy, Pandas
-- **GenAI**: Fine-tuning models, Prompt Engineering
-- **Model Deployment**: Hugging Face Hub, Web Integration
-
-### 🌐 **Frontend Development**
-- **React**: Component development, State management, Routing
-- **UI/UX**: Responsive design, Bootstrap, CSS Modules
-- **Mobile**: React Native (familiar)
-
-### ⚙️ **Backend Development**
-- **Django**: Full-stack web applications, REST APIs, Authentication
-- **Node.js & Express**: RESTful services, JWT authentication
-- **API Development**: RESTful architecture, Database integration
-
-### 🗄️ **Databases**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
-
-### 🔧 **Tools & Platforms**
-- **Development**: Visual Studio Code, Git, Linux Shell
-- **Cloud**: Google Cloud Platform (GCP)
-- **Desktop Apps**: Tkinter GUI development
-- **Automation**: Bash scripting, System administration
-
-## 🏆 Featured Projects
-
-### 🩺 **AI-Powered Skin Cancer Prediction App**
-*Personal Project | AI Developer*
-
-Developed a web-based diagnostic tool using deep learning to predict skin cancer from uploaded images with high accuracy.
-
-**Key Features:**
-- CNN model trained for medical image classification
-- Django backend with intuitive image upload interface
-- Real-time model inference and result visualization
-- Clean UI/UX design focused on accessibility
-
-**Tech Stack:** `Python` `Django` `TensorFlow` `NumPy` `Bootstrap`
-
-### 📝 **Full-Stack Blog Platform**
-*Personal Project | Full-Stack Developer*
-
-Built a responsive blog platform with comprehensive user management and content creation features.
-
-**Key Features:**
-- User authentication (login/signup) with secure workflows
-- Post creation, editing, and comment functionality
-- RESTful API architecture with Django views
-- Mobile-responsive design with Bootstrap
-
-**Tech Stack:** `Django` `PostgreSQL` `Bootstrap` `Git`
-
-### 📱 **Social Media Platform**
-*College Project | Full-Stack Developer*
-
-Created a dynamic social media application with real-time features and modern UI.
-
-**Key Features:**
-- User profiles and real-time post feeds
-- Interactive features (likes, comments, sharing)
-- JWT-based authentication and authorization
-- RESTful APIs with Express.js
-
-**Tech Stack:** `React` `Node.js` `Express` `MongoDB` `JWT` `CSS Modules`
-
-## 🤗 **Hugging Face Portfolio**
-
-Explore my fine-tuned models and AI experiments:
-
-**[HuggingFace Profile: rverma0631](https://huggingface.co/rverma0631)**
-
-- 🔥 Custom fine-tuned language models
-- 🚀 Interactive AI demos and spaces
-- 📊 Model performance benchmarks and documentation
-
-## 📊 **GitHub Stats**
-
-![Rakshit's GitHub stats](https://github-readme-stats.vercel.app/api?username=rakshverma&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rakshverma&layout=compact&theme=radical)
-
-## 🎯 **Current Focus**
-
-```python
-current_goals = {
-    "learning": [
-        "Advanced fine-tuning techniques for LLMs",
-        "RAG systems and vector databases",
-        "Multimodal AI applications"
-    ],
-    "building": [
-        "AI-powered web applications",
-        "Scalable backend architectures",
-        "Intuitive user interfaces for AI tools"
-    ],
-    "contributing": [
-        "Open-source AI/ML projects",
-        "Community model fine-tuning",
-        "Technical documentation and tutorials"
-    ]
-}
-```
-
-## 💼 **Professional Experience**
-
-**Full-Stack Web Developer** | *Personal Projects*
-- Built responsive web applications with Django and React
-- Implemented secure authentication systems and RESTful APIs
-- Created automation tools using Bash scripting
-- Developed desktop applications with Tkinter
-
-**AI Developer** | *Machine Learning Projects*
-- Applied deep learning techniques (CNNs, LLMs) for intelligent applications
-- Integrated trained models into web applications
-- Focused on clean UI/UX design for AI tools
-- Experience with model deployment and inference optimization
-
-## 🌟 **What Makes Me Unique**
-
-- **Bridge Builder**: Seamlessly connecting AI/ML models with user-friendly web interfaces
-- **Problem Solver**: Creating practical solutions using the right mix of technologies
-- **Continuous Learner**: Always exploring the latest developments in GenAI and web technologies
-- **Quality Focused**: Writing clean, maintainable code with attention to user experience
-
-## 📚 **Learning Journey**
-
-- 🧪 Experimenting with cutting-edge GenAI techniques
-- 🌍 Contributing to the AI community through model sharing
-- 📖 Documenting projects and sharing knowledge
-- 🔧 Building tools that make AI more accessible
-
-## 🤝 **Let's Connect!**
-
-I'm always excited to collaborate on innovative projects or discuss the latest in GenAI and web development!
-
-- 💼 **LinkedIn**: [Rakshit Verma](https://www.linkedin.com/in/rakshit-verma-472654313/)
-- 🐙 **GitHub**: [rakshverma](https://github.com/rakshverma)
-- 🌐 **Portfolio**: [rakshit-verma-portfolio.vercel.app](https://rakshit-verma-portfolio.vercel.app/)
-- 📧 **Email**: vermarakshit609@gmail.com
-- 🤗 **HuggingFace**: [rverma0631](https://huggingface.co/rverma0631)
+</div>
 
 ---
 
-⭐ **"Turning ideas into intelligent applications, one line of code at a time."** 🚀
+## Neural core
+
+I build AI systems across **computer vision, multimodal learning, speech AI, and generative modeling**. My work sits at the intersection of research and deployment: designing models, measuring them honestly, optimizing inference, and turning them into reliable software.
+
+~~~text
+CURRENT SIGNAL
+├── Production computer-vision pipelines with Python and PyTorch
+├── Low-latency inference optimization with NVIDIA TensorRT
+├── State-space models for hyperspectral imaging and biosignals
+└── Retrieval-augmented, multimodal, and speech-AI systems
+~~~
+
+> B.Tech in Computer Science and Engineering · Minor in Cybersecurity · GPA 9.19/10
+
+## Current work
+
+- Building end-to-end computer-vision workflows spanning preprocessing, training, inference, evaluation, and deployment.
+- Optimizing trained models for low-latency execution and benchmarking accuracy, throughput, and deployment performance.
+- Researching spectral-spatial state-space architectures for hyperspectral reconstruction across 31 spectral bands.
+- Exploring Mamba-based temporal modeling for EMG signal classification and prosthetic applications.
+- Developing context-grounded retrieval pipelines and multilingual speech systems.
+
+## Research
+
+### Spectral-Spatial State-Space Modeling
+
+**Hyperspectral image generation · Co-author · Under review**
+
+Designed a generative architecture that fuses high-resolution multispectral and low-resolution hyperspectral inputs. Integrated Mamba and SSTB modules for hybrid local-global modeling and long-range spectral learning.
+
+Mamba · SSTB · Hyperspectral Imaging · Generative Modeling · PyTorch
+
+**Result:** State-of-the-art PSNR and SSIM on the CAVE benchmark.
+
+### Mamba for EMG Signal Classification
+
+**Biosignal modeling · Co-author · Under review**
+
+Implemented a state-space architecture for long-range temporal modeling of EMG biosignals, with a focus on signal fidelity and prosthetic modeling.
+
+Mamba · EMG · Time Series · Biosignals · Deep Learning
+
+**Result:** Outperformed LSTM and GRU baselines in SNR and correlation metrics.
+
+## Selected systems
+
+| Project | What it does | Signal |
+|---|---|---|
+| **Constellation Detection System** | Real-time 16-class object detection with a Django backend, GPS recommendations, and multilingual voice interaction. | **95.8% mAP@50**, 90.5% precision, 95.6% recall |
+| **Multimodal Representation Learning** | Scalable CLIP embedding and PyTorch inference pipeline for large-scale feature extraction. | **Top 160**, Amazon ML Challenge |
+| **Neural Net Trainer** | Containerized platform for long-running PyTorch jobs with live metrics over SSE and downloadable artifacts. | Django · Docker · Railway |
+| **Verilog MAC Pipeline** | Optimized matrix-multiplication pipeline using parallel multiply-accumulate units. | **1st place**, HackMaze-2 |
+
+## Earlier builds
+
+These projects shaped the full-stack foundation I now bring to AI systems:
+
+- **AI-assisted skin analysis prototype** — CNN inference integrated with a Django image-upload workflow.
+- **Full-stack publishing platform** — authentication, content workflows, comments, and responsive views.
+- **Social platform prototype** — React interface, REST APIs, JWT authentication, and MongoDB persistence.
+- **Neural network from scratch in C** — forward propagation, backpropagation, gradients, and parameter optimization without ML frameworks.
+
+## Technical spectrum
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-10141A?style=for-the-badge&logo=python&logoColor=B8FF2C)
+![PyTorch](https://img.shields.io/badge/PyTorch-10141A?style=for-the-badge&logo=pytorch&logoColor=61E6FF)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-10141A?style=for-the-badge&logo=tensorflow&logoColor=DCA64A)
+![OpenCV](https://img.shields.io/badge/OpenCV-10141A?style=for-the-badge&logo=opencv&logoColor=B8FF2C)
+![Hugging Face](https://img.shields.io/badge/Transformers-10141A?style=for-the-badge&logo=huggingface&logoColor=DCA64A)
+![NVIDIA](https://img.shields.io/badge/TensorRT-10141A?style=for-the-badge&logo=nvidia&logoColor=B8FF2C)
+![Django](https://img.shields.io/badge/Django-10141A?style=for-the-badge&logo=django&logoColor=61E6FF)
+![FastAPI](https://img.shields.io/badge/FastAPI-10141A?style=for-the-badge&logo=fastapi&logoColor=B8FF2C)
+![Docker](https://img.shields.io/badge/Docker-10141A?style=for-the-badge&logo=docker&logoColor=61E6FF)
+![Linux](https://img.shields.io/badge/Linux-10141A?style=for-the-badge&logo=linux&logoColor=DCA64A)
+![C](https://img.shields.io/badge/C-10141A?style=for-the-badge&logo=c&logoColor=61E6FF)
+![Java](https://img.shields.io/badge/Java-10141A?style=for-the-badge&logo=openjdk&logoColor=B8FF2C)
+
+</div>
+
+| Area | Tools |
+|---|---|
+| **ML / Deep Learning** | PyTorch, TensorFlow, Hugging Face Transformers, Scikit-learn, NumPy, Pandas |
+| **Computer Vision** | OpenCV, YOLO, object detection, semantic segmentation |
+| **LLM / Speech AI** | RAG, LLMs, TTS, ASR, NVIDIA NeMo |
+| **Deployment** | TensorRT, Docker, FastAPI, Django, REST APIs, Linux, Git |
+
+## Recognition
+
+- **1st place — HackMaze-2:** optimized Verilog pipeline for matrix multiplication using MAC units.
+- **1st place — Vidyut Vega Hackathon:** low-latency computer vision deployed on Raspberry Pi.
+- **2nd place — Tech Odyssey Hackathon:** complete neural network implemented from scratch in C.
+- **Top 160 — Amazon ML Challenge:** multimodal representation learning with CLIP.
+
+## Certifications
+
+- **Oracle Certified Professional** — Generative AI
+- **DeepLearning.AI** — Convolutional Neural Networks
+- **DeepLearning.AI** — Neural Networks and Deep Learning
+- **University of Michigan** — Building Web Applications in Django
+- **NIELIT** — Data Analysis with Python
+
+## GitHub signal
+
+<div align="center">
+
+![Rakshit's GitHub stats](https://github-readme-stats.vercel.app/api?username=rakshverma&show_icons=true&hide_border=true&bg_color=080A0D&title_color=B8FF2C&text_color=F2F0E9&icon_color=61E6FF)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rakshverma&layout=compact&hide_border=true&bg_color=080A0D&title_color=B8FF2C&text_color=F2F0E9)
+
+</div>
 
 ---
 
-*Feel free to explore my repositories and don't hesitate to reach out for collaborations or just a friendly chat about tech!*
+<div align="center">
+
+### Build boldly. Measure honestly. Ship reliably.
+
+[Portfolio](https://rakshit-verma.me) · [GitHub](https://github.com/rakshverma) · [LinkedIn](https://linkedin.com/in/rakshit-verma07) · [Hugging Face](https://huggingface.co/rverma0631)
+
+</div>
